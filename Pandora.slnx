@@ -1,0 +1,45 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="File.API/File.API.csproj" />
+    <Project Path="Identity.API/Identity.API.csproj" />
+    <Project Path="Notification.API/Notification.API.csproj" />
+    <Project Path="Pandora.API/Pandora.API.csproj" />
+  </Folder>
+  <Folder Name="/Frontend/">
+    <Project Path="DesignStudio.Web/designstudio.web.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+    <Project Path="Entities.Web/entities.web.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+    <Project Path="Pandora.Web/pandora.web.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+    <Project Path="Shared/shared.UI.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Folder Name="/Gateway/">
+    <Project Path="Gateway.API/Gateway.API.csproj" />
+  </Folder>
+  <Folder Name="/Modules/" />
+  <Folder Name="/Modules/DesignStudio/">
+    <Project Path="DesignStudio.API/DesignStudio.API.csproj" />
+    <Project Path="DesignStudio.Application/DesignStudio.Application.csproj" />
+    <Project Path="DesignStudio.Domain/DesignStudio.Domain.csproj" />
+    <Project Path="DesignStudio.Infrastructure/DesignStudio.Infrastructure.csproj" />
+    <Project Path="DesignStudio.Persistence/DesignStudio.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Modules/Entities/" />
+  <Folder Name="/Services/">
+    <Project Path="Audit.Worker/Audit.Worker.csproj" />
+    <Project Path="Notification.Worker/Notification.Worker.csproj" />
+    <Project Path="OCR.Worker/OCR.Worker.csproj" />
+    <Project Path="PDF.Worker/PDF.Worker.csproj" />
+  </Folder>
+  <Folder Name="/Shared/" />
+</Solution>
