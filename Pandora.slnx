@@ -10,7 +10,7 @@
       <Build />
       <Deploy />
     </Project>
-    <Project Path="Entities.Web/entities.web.esproj">
+    <Project Path="Entities.Web/workspace.web.esproj">
       <Build />
       <Deploy />
     </Project>
@@ -32,14 +32,15 @@
     <Project Path="DesignStudio.Application/DesignStudio.Application.csproj" />
     <Project Path="DesignStudio.Domain/DesignStudio.Domain.csproj" />
     <Project Path="DesignStudio.Infrastructure/DesignStudio.Infrastructure.csproj" />
-    <Project Path="DesignStudio.Persistence/DesignStudio.Persistence.csproj" />
   </Folder>
-  <Folder Name="/Modules/Entities/" />
+  <Folder Name="/Modules/Workspace/" />
   <Folder Name="/Services/">
     <Project Path="Audit.Worker/Audit.Worker.csproj" />
     <Project Path="Notification.Worker/Notification.Worker.csproj" />
     <Project Path="OCR.Worker/OCR.Worker.csproj" />
     <Project Path="PDF.Worker/PDF.Worker.csproj" />
   </Folder>
-  <Folder Name="/Shared/" />
+  <Folder Name="/Shared/">
+    <Project Path="DesignStudio.Persistence/Persistence.csproj" />
+  </Folder>
 </Solution>
