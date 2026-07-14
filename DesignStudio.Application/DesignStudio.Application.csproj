@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\DesignStudio.Persistence\DesignStudio.Persistence.csproj" />
+  </ItemGroup>
+
 </Project>
