@@ -1,7 +1,6 @@
-﻿using DesignStudio.Application.DTO;
+using DesignStudio.Application.DTO;
 using DesignStudio.Domain.Common;
 using DesignStudio.Domain.Entities;
-using DesignStudio.Persistence.Repositeries.Implimentations;
 using System;
 using System.Collections.Generic;
 using System.Linq.Expressions;

@@ -41,10 +41,6 @@
     <Project Path="PDF.Worker/PDF.Worker.csproj" />
   </Folder>
   <Folder Name="/Shared/">
-<<<<<<< HEAD
     <Project Path="DesignStudio.Persistence/Persistence.csproj" />
-=======
-    <Project Path="DesignStudio.Persistence/DesignStudio.Persistence.csproj" />
->>>>>>> 83ebe34 (Backend)
   </Folder>
 </Solution>

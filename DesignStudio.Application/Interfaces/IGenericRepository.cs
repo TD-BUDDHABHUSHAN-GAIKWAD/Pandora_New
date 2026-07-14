@@ -1,8 +1,10 @@
-﻿using DesignStudio.Domain.Common;
+using DesignStudio.Domain.Common;
 using System;
 using System.Collections.Generic;
 using System.Linq.Expressions;
 using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
 
 namespace DesignStudio.Persistence.Repositeries.Interfaces
 {
@@ -10,11 +12,10 @@ namespace DesignStudio.Persistence.Repositeries.Interfaces
     {
         public Task AddAsync(T entity, CancellationToken ct = default);
         
-        public Task<T?> GetByIdAsync(int id,CancellationToken ct = default);
-        public Task<IEnumerable<T>> GetAllAsync(bool asNoTracking = true,CancellationToken ct = default);
+        public Task<T?> GetByIdAsync(int id, CancellationToken ct = default);
+        public Task<IEnumerable<T>> GetAllAsync(bool asNoTracking = true, CancellationToken ct = default);
 
         public void Update(T entity);
-
 
         public Task<bool> DeleteAsync(int id, CancellationToken ct = default);
      
@@ -29,6 +30,5 @@ namespace DesignStudio.Persistence.Repositeries.Interfaces
               CancellationToken ct = default);
 
         public Task<int> SaveChnagesAsync(CancellationToken ct = default);
-
     }
 }

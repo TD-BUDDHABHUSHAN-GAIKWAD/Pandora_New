@@ -6,7 +6,7 @@ import {
   Calendar,
   AlignLeft,
   ChevronDown,
-  CircleDot,
+    CircleDot,
   CheckSquare,
   Sliders,
   Star,
@@ -610,9 +610,9 @@ export default function Entities() {
     }
 
     if (method === "blank") {
-      executeCreateRecord("blank", []);
+      executeCreateRecord(newFormName, newBusinessType, []);
     } else if (method === "template") {
-      executeCreateRecord("template", templateElements);
+      executeCreateRecord(newFormName, newBusinessType, templateElements);
     } else if (method === "copy") {
       if (records.length === 0) {
         toast.error("No existing records to copy from");

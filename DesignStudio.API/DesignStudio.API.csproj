@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -23,7 +23,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\DesignStudio.Application\DesignStudio.Application.csproj" />
-    <ProjectReference Include="..\DesignStudio.Persistence\DesignStudio.Persistence.csproj" />
+    <ProjectReference Include="..\DesignStudio.Persistence\Persistence.csproj" />
   </ItemGroup>
 
 </Project>
